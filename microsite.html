@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Product Video Showcase</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            overflow-y: scroll;
+        }
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #ff0000; /* red accent */
+        }
+        .video-section {
+            margin-bottom: 40px;
+        }
+        video {
+            width: 100%;
+            height: auto;
+            border: 2px solid #ff0000; /* red accent */
+        }
+        .description {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class='container'>
+        <h1>Product Video Showcase</h1>
+
+        <div class='video-section'>
+            <video controls>
+                <source src='video1.mp4' type='video/mp4'>
+                Your browser does not support the video tag.
+            </video>
+            <div class='description'>Product Video 1 Description</div>
+        </div>
+
+        <div class='video-section'>
+            <video controls>
+                <source src='video2.mp4' type='video/mp4'>
+                Your browser does not support the video tag.
+            </video>
+            <div class='description'>Product Video 2 Description</div>
+        </div>
+
+        <div class='video-section'>
+            <video controls>
+                <source src='video3.mp4' type='video/mp4'>
+                Your browser does not support the video tag.
+            </video>
+            <div class='description'>Product Video 3 Description</div>
+        </div>
+    </div>
+</body>
+</html>
